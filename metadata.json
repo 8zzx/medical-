@@ -1,0 +1,5 @@
+{
+  "name": "Medical Devices Guide",
+  "description": "An educational application for medical students and professionals to learn about medical devices, their operation, common faults, and troubleshooting solutions, with an integrated AI assistant.",
+  "requestFramePermissions": []
+}
